@@ -1,0 +1,8 @@
+{
+  "name": "backend-helpers",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "leetcode-query": "^2.0.1"
+  }
+}

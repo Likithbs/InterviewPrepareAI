@@ -1,0 +1,23 @@
+{
+  "http_options": "typing.Optional[google.genai.types.HttpOptions]",
+  "generation_config": "typing.Optional[google.genai.types.GenerationConfig]",
+  "response_modalities": "typing.Optional[list[google.genai.types.Modality]]",
+  "temperature": "typing.Optional[float]",
+  "top_p": "typing.Optional[float]",
+  "top_k": "typing.Optional[float]",
+  "max_output_tokens": "typing.Optional[int]",
+  "media_resolution": "typing.Optional[google.genai.types.MediaResolution]",
+  "seed": "typing.Optional[int]",
+  "speech_config": "typing.Optional[google.genai.types.SpeechConfig]",
+  "thinking_config": "typing.Optional[google.genai.types.ThinkingConfig]",
+  "enable_affective_dialog": "typing.Optional[bool]",
+  "system_instruction": "typing.Union[google.genai.types.Content, str, PIL.Image.Image, google.genai.types.File, google.genai.types.Part, list[typing.Union[str, PIL.Image.Image, google.genai.types.File, google.genai.types.Part]], NoneType]",
+  "tools": "typing.Optional[list[typing.Union[google.genai.types.Tool, typing.Callable[..., typing.Any]]]]",
+  "session_resumption": "typing.Optional[google.genai.types.SessionResumptionConfig]",
+  "input_audio_transcription": "typing.Optional[google.genai.types.AudioTranscriptionConfig]",
+  "output_audio_transcription": "typing.Optional[google.genai.types.AudioTranscriptionConfig]",
+  "realtime_input_config": "typing.Optional[google.genai.types.RealtimeInputConfig]",
+  "context_window_compression": "typing.Optional[google.genai.types.ContextWindowCompressionConfig]",
+  "proactivity": "typing.Optional[google.genai.types.ProactivityConfig]",
+  "explicit_vad_signal": "typing.Optional[bool]"
+}

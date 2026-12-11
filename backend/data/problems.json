@@ -1,0 +1,177 @@
+[
+  {
+    "title": "Two Sum",
+    "slug": "two-sum",
+    "url": "https://leetcode.com/problems/two-sum/",
+    "difficulty": "Easy",
+    "tags": ["Array", "Hash Table"]
+  },
+  {
+    "title": "Add Two Numbers",
+    "slug": "add-two-numbers",
+    "url": "https://leetcode.com/problems/add-two-numbers/",
+    "difficulty": "Medium",
+    "tags": ["Linked List", "Math"]
+  },
+  {
+    "title": "Longest Substring Without Repeating Characters",
+    "slug": "longest-substring-without-repeating-characters",
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "difficulty": "Medium",
+    "tags": ["Hash Table", "String", "Sliding Window"]
+  },
+  {
+    "title": "Median of Two Sorted Arrays",
+    "slug": "median-of-two-sorted-arrays",
+    "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+    "difficulty": "Hard",
+    "tags": ["Array", "Binary Search"]
+  },
+  {
+    "title": "Longest Palindromic Substring",
+    "slug": "longest-palindromic-substring",
+    "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+    "difficulty": "Medium",
+    "tags": ["String", "Dynamic Programming"]
+  },
+  {
+    "title": "Valid Parentheses",
+    "slug": "valid-parentheses",
+    "url": "https://leetcode.com/problems/valid-parentheses/",
+    "difficulty": "Easy",
+    "tags": ["String", "Stack"]
+  },
+  {
+    "title": "Merge Two Sorted Lists",
+    "slug": "merge-two-sorted-lists",
+    "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+    "difficulty": "Easy",
+    "tags": ["Linked List", "Recursion"]
+  },
+  {
+    "title": "Maximum Subarray",
+    "slug": "maximum-subarray",
+    "url": "https://leetcode.com/problems/maximum-subarray/",
+    "difficulty": "Medium",
+    "tags": ["Array", "Dynamic Programming", "Divide and Conquer"]
+  },
+  {
+    "title": "Climbing Stairs",
+    "slug": "climbing-stairs",
+    "url": "https://leetcode.com/problems/climbing-stairs/",
+    "difficulty": "Easy",
+    "tags": ["Math", "Dynamic Programming"]
+  },
+  {
+    "title": "Best Time to Buy and Sell Stock",
+    "slug": "best-time-to-buy-and-sell-stock",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "difficulty": "Easy",
+    "tags": ["Array", "Dynamic Programming"]
+  },
+  {
+    "title": "Binary Tree Inorder Traversal",
+    "slug": "binary-tree-inorder-traversal",
+    "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    "difficulty": "Easy",
+    "tags": ["Stack", "Tree", "DFS"]
+  },
+  {
+    "title": "Reverse Linked List",
+    "slug": "reverse-linked-list",
+    "url": "https://leetcode.com/problems/reverse-linked-list/",
+    "difficulty": "Easy",
+    "tags": ["Linked List", "Recursion"]
+  },
+  {
+    "title": "Merge Intervals",
+    "slug": "merge-intervals",
+    "url": "https://leetcode.com/problems/merge-intervals/",
+    "difficulty": "Medium",
+    "tags": ["Array", "Sorting"]
+  },
+  {
+    "title": "Coin Change",
+    "slug": "coin-change",
+    "url": "https://leetcode.com/problems/coin-change/",
+    "difficulty": "Medium",
+    "tags": ["Array", "Dynamic Programming", "BFS"]
+  },
+  {
+    "title": "Product of Array Except Self",
+    "slug": "product-of-array-except-self",
+    "url": "https://leetcode.com/problems/product-of-array-except-self/",
+    "difficulty": "Medium",
+    "tags": ["Array", "Prefix Sum"]
+  },
+  {
+    "title": "3Sum",
+    "slug": "3sum",
+    "url": "https://leetcode.com/problems/3sum/",
+    "difficulty": "Medium",
+    "tags": ["Array", "Two Pointers", "Sorting"]
+  },
+  {
+    "title": "Container With Most Water",
+    "slug": "container-with-most-water",
+    "url": "https://leetcode.com/problems/container-with-most-water/",
+    "difficulty": "Medium",
+    "tags": ["Array", "Two Pointers", "Greedy"]
+  },
+  {
+    "title": "Group Anagrams",
+    "slug": "group-anagrams",
+    "url": "https://leetcode.com/problems/group-anagrams/",
+    "difficulty": "Medium",
+    "tags": ["Array", "Hash Table", "String"]
+  },
+  {
+    "title": "Number of Islands",
+    "slug": "number-of-islands",
+    "url": "https://leetcode.com/problems/number-of-islands/",
+    "difficulty": "Medium",
+    "tags": ["Array", "DFS", "BFS", "Union Find"]
+  },
+  {
+    "title": "Word Search",
+    "slug": "word-search",
+    "url": "https://leetcode.com/problems/word-search/",
+    "difficulty": "Medium",
+    "tags": ["Array", "Backtracking", "Matrix"]
+  },
+  {
+    "title": "Trapping Rain Water",
+    "slug": "trapping-rain-water",
+    "url": "https://leetcode.com/problems/trapping-rain-water/",
+    "difficulty": "Hard",
+    "tags": ["Array", "Two Pointers", "Stack", "Dynamic Programming"]
+  },
+  {
+    "title": "Merge k Sorted Lists",
+    "slug": "merge-k-sorted-lists",
+    "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+    "difficulty": "Hard",
+    "tags": ["Linked List", "Divide and Conquer", "Heap"]
+  },
+  {
+    "title": "LRU Cache",
+    "slug": "lru-cache",
+    "url": "https://leetcode.com/problems/lru-cache/",
+    "difficulty": "Medium",
+    "tags": ["Hash Table", "Linked List", "Design"]
+  },
+  {
+    "title": "Serialize and Deserialize Binary Tree",
+    "slug": "serialize-and-deserialize-binary-tree",
+    "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+    "difficulty": "Hard",
+    "tags": ["String", "Tree", "BFS", "DFS", "Design"]
+  },
+  {
+    "title": "Course Schedule",
+    "slug": "course-schedule",
+    "url": "https://leetcode.com/problems/course-schedule/",
+    "difficulty": "Medium",
+    "tags": ["DFS", "BFS", "Graph", "Topological Sort"]
+  }
+]
